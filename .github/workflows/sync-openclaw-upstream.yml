@@ -4,8 +4,6 @@ on:
   push:
     branches:
       - main
-    paths:
-      - ".github/workflows/sync-openclaw-upstream.yml"
   workflow_dispatch:
 
 permissions:
