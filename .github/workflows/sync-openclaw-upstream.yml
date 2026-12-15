@@ -33,7 +33,7 @@ jobs:
         run: |
           rsync -a --delete \
             --exclude='.git' \
-            --exclude='.github/workflows/sync-openclaw-upstream.yml' \
+            --exclude='.github/workflows/**' \
             --exclude='apps/android/Config/ReleaseSigning.json' \
             --exclude='apps/ios/Config/AppStoreSigning.json' \
             --exclude='apps/ios/Config/Signing.xcconfig' \
