@@ -1,0 +1,54 @@
+name: Sync official OpenClaw source
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/sync-openclaw-upstream.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: official-openclaw-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out this repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch the official OpenClaw main branch
+        run: |
+          git clone --depth 1 https://github.com/openclaw/openclaw.git /tmp/openclaw-upstream
+          echo "UPSTREAM_SHA=$(git -C /tmp/openclaw-upstream rev-parse HEAD)" >> "$GITHUB_ENV"
+
+      - name: Replace project files and retain private configuration
+        run: |
+          rsync -a --delete \
+            --exclude='.git' \
+            --exclude='.github/workflows/sync-openclaw-upstream.yml' \
+            --exclude='apps/android/Config/ReleaseSigning.json' \
+            --exclude='apps/ios/Config/AppStoreSigning.json' \
+            --exclude='apps/ios/Config/Signing.xcconfig' \
+            --exclude='.claude/settings.json' \
+            --exclude='.agents/skills/openclaw-qa-testing/references/credentials.md' \
+            /tmp/openclaw-upstream/ ./
+
+      - name: Commit and push the complete replacement
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all
+          if git diff --cached --quiet; then
+            echo "Repository already matches the official upstream."
+            exit 0
+          fi
+          git commit -m "Replace project with official OpenClaw ${UPSTREAM_SHA}"
+          git push origin HEAD:main
