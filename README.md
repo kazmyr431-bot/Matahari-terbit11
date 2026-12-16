@@ -330,4 +330,4 @@ clawtributors:hidden:end -->
 
 ## License
 
-[MIT](LICENSE) © OpenClaw Foundation. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for incorporated or adapted code.
+[MIT](LICENSE) © OpenClaw Foundation. See [PROJECT-LICENSES.md](PROJECT-LICENSES.md) for the project's central license and copyright guide, and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the complete notices for incorporated or adapted code.
