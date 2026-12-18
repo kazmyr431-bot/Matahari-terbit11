@@ -1522,7 +1522,7 @@
       "selectAccount": "یک حساب انتخاب کنید",
       "accountOption": "{account} ({accountId})",
       "addByHandle": "افزودن با نام کاربری X",
-      "handlePlaceholder": "@handle",
+      "handlePlaceholder": "@نام‌کاربری",
       "addAccount": "افزودن حساب",
       "lookupHint": "جست‌وجوی نام کاربری X هزینه‌ای برابر با ۰٫۰۱ دلار دارد. موارد موجود در فایل پیکربندی در اینجا فقط خواندنی هستند.",
       "updating": "در حال به‌روزرسانی پاسخ‌های X",
