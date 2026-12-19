@@ -115,7 +115,7 @@
     <string name="notification_reply_gateway_offline" tools:ignore="MissingTranslation">Reconnect this chat’s Gateway on your phone.</string>
     <string name="notification_phone_changed_title">Open OpenClaw to reply</string>
     <string name="notification_phone_changed_text">Your preferred phone changed. Open the app to reload the session before replying.</string>
-    <string name="tile_label">OpenClaw</string>
+    <string name="tile_label">Toloou</string>
     <string name="tile_description">Open sessions and reply through your paired phone</string>
     <string name="tile_open">OPEN</string>
     <string name="tile_phone_proxy">PHONE PROXY</string>
