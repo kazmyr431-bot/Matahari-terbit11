@@ -47,41 +47,41 @@
 		<true/>
 	</dict>
 	<key>NSBluetoothAlwaysUsageDescription</key>
-	<string>Toloou uses Bluetooth to securely set up a nearby ESP device when you choose device setup.</string>
+	<string>OpenClaw uses Bluetooth to securely set up a nearby ESP device when you choose device setup.</string>
 	<key>NSBonjourServices</key>
 	<array>
 		<string>_openclaw-gw._tcp</string>
 	</array>
 	<key>NSCalendarsFullAccessUsageDescription</key>
-	<string>Toloou uses your calendars to show events and scheduling context when you enable calendar access. When your assistant uses event details, Toloou sends them through your paired Gateway to your configured AI provider.</string>
+	<string>OpenClaw uses your calendars to show events and scheduling context when you enable calendar access. When your assistant uses event details, OpenClaw sends them through your paired Gateway to your configured AI provider.</string>
 	<key>NSCalendarsUsageDescription</key>
-	<string>Toloou uses your calendars to show events and scheduling context when you enable calendar access. When your assistant uses event details, Toloou sends them through your paired Gateway to your configured AI provider.</string>
+	<string>OpenClaw uses your calendars to show events and scheduling context when you enable calendar access. When your assistant uses event details, OpenClaw sends them through your paired Gateway to your configured AI provider.</string>
 	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
-	<string>Toloou uses your calendars to add events when you enable calendar access. When your assistant adds an event, Toloou sends its details through your paired Gateway to your configured AI provider.</string>
+	<string>OpenClaw uses your calendars to add events when you enable calendar access. When your assistant adds an event, OpenClaw sends its details through your paired Gateway to your configured AI provider.</string>
 	<key>NSCameraUsageDescription</key>
-	<string>Toloou uses the camera when you scan a Gateway or device setup QR code or ask your paired Gateway or assistant to capture a photo or short video from this iPhone, for example to connect to your Gateway or show your assistant a document, device screen, or workspace.</string>
+	<string>OpenClaw uses the camera when you scan a Gateway or device setup QR code or ask your paired Gateway or assistant to capture a photo or short video from this iPhone, for example to connect to your Gateway or show your assistant a document, device screen, or workspace.</string>
 	<key>NSContactsUsageDescription</key>
-	<string>Toloou uses your contacts so you can search and reference people while using the assistant. When your assistant uses contact details, Toloou sends them through your paired Gateway to your configured AI provider.</string>
+	<string>OpenClaw uses your contacts so you can search and reference people while using the assistant. When your assistant uses contact details, OpenClaw sends them through your paired Gateway to your configured AI provider.</string>
 	<key>NSHealthShareUsageDescription</key>
-	<string>Toloou reads your steps, sleep, resting heart rate, and workouts from the Apple Health app to create summaries you request and send them through your Gateway to your configured AI provider.</string>
+	<string>OpenClaw reads your steps, sleep, resting heart rate, and workouts from the Apple Health app to create summaries you request and send them through your Gateway to your configured AI provider.</string>
 	<key>NSHealthUpdateUsageDescription</key>
-	<string>Toloou does not write to the Apple Health app. It uses read-only data to create summaries you request and send them through your Gateway to your configured AI provider.</string>
+	<string>OpenClaw does not write to the Apple Health app. It uses read-only data to create summaries you request and send them through your Gateway to your configured AI provider.</string>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Toloou discovers and connects to your Toloou gateway on the local network.</string>
+	<string>OpenClaw discovers and connects to your OpenClaw gateway on the local network.</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-	<string>Toloou can share your location in the background when you enable Always. When your assistant uses your location, Toloou sends it through your paired Gateway to your configured AI provider.</string>
+	<string>OpenClaw can share your location in the background when you enable Always. When your assistant uses your location, OpenClaw sends it through your paired Gateway to your configured AI provider.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Toloou uses your location when you allow location sharing. When your assistant uses your location, Toloou sends it through your paired Gateway to your configured AI provider.</string>
+	<string>OpenClaw uses your location when you allow location sharing. When your assistant uses your location, OpenClaw sends it through your paired Gateway to your configured AI provider.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Toloou uses the microphone for realtime chat, voice wake, push-to-talk, and voice notes.</string>
+	<string>OpenClaw uses the microphone for realtime chat, voice wake, push-to-talk, and voice notes.</string>
 	<key>NSMotionUsageDescription</key>
-	<string>Toloou may use motion data to support device-aware interactions and automations. When your assistant uses motion data, Toloou sends it through your paired Gateway to your configured AI provider.</string>
+	<string>OpenClaw may use motion data to support device-aware interactions and automations. When your assistant uses motion data, OpenClaw sends it through your paired Gateway to your configured AI provider.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Toloou lets your assistant read photos you allow and lets you choose photos to share.</string>
+	<string>OpenClaw lets your assistant read photos you allow and lets you choose photos to share.</string>
 	<key>NSRemindersFullAccessUsageDescription</key>
-	<string>Toloou uses your reminders to list, add, and complete tasks when you enable reminders access.</string>
+	<string>OpenClaw uses your reminders to list, add, and complete tasks when you enable reminders access.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>Toloou uses on-device speech recognition for talk mode and voice wake.</string>
+	<string>OpenClaw uses on-device speech recognition for talk mode and voice wake.</string>
 	<key>NSSupportsLiveActivities</key>
 	<true/>
 	<key>NSUserActivityTypes</key>
